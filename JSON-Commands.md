@@ -1,3 +1,4 @@
+Escanor Redis Extension Commands
 ```resp
 JSET key value
 ```
@@ -9,8 +10,9 @@ JMERGE key value
 JGET key
 ```
 ```resp
-JPATH key path
+JPATH key xpath
 ```
+> Json xpath specifications can be found [here](https://goessner.net/articles/JsonPath/)
 ```resp
 JDEL key
 ```
