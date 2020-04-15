@@ -13,7 +13,7 @@ GEORADIUS key longitude latitude radius m|km|mi [ASC|DESC]
 ```resp
 GEORADIUSBYMEMBER key member radius m|km|mi [ASC|DESC]
 ```
-## Escanor Extension
+### Escanor Extension
 ```resp
 GEOJSON key member [member ...]
 ```
@@ -27,7 +27,7 @@ GEODEL key
 ```
 Removes the key from Geo Table
 
-Example (Using Cli)
+### Example (Using Cli)
 ```
 
 > GEOADD stores -1.596427 5.506981 kumasi-store1 -1.588801 5.482034 kumasi-store2
