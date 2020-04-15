@@ -13,3 +13,40 @@ Escanor is a high performance in memory database written in [rust](http://rust-l
 - Asynchronous Server 
 
 - Great support for Json Storage
+
+- Support for Redis Clients and Libraries
+
+- Client Cli included.
+
+## Installation
+- You can [Download](https://github.com/mambisi/escanor/releases) the prebuilt binary for (Windows,Linux and Mac) on the release page.
+- Build from the source.
+
+### Installing on Ubuntu
+[Download](https://github.com/mambisi/escanor/releases) the Debian package.
+```sh
+$ dpkg -i path/escanor_0.1.0_amd64.deb
+```
+Run the server
+```sh
+$ escaper-server
+```
+Run the server in background and enable able after system reboot.
+```sh
+$ systemctl start escanor-server
+```
+```sh
+$ systemctl enable escanor-server
+```
+```sh
+$ systemctl enable escanor-server
+```
+Run the Cli
+```sh
+$ escanor-cli
+```
+## Runu
+
+
+
+
