@@ -13,7 +13,7 @@ GEORADIUS key longitude latitude radius m|km|mi [ASC|DESC]
 ```resp
 GEORADIUSBYMEMBER key member radius m|km|mi [ASC|DESC]
 ```
-Escanor Extension
+## Escanor Extension
 ```resp
 GEOJSON key member [member ...]
 ```
