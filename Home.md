@@ -49,6 +49,18 @@ Download the ``escanor_0.1.0_win64.zip`` there are two files ``escanor-server.ex
 ### Installing on Mac
 Download the ``escanor_0.1.0_osx.zip`` there are two files ``escanor-server`` and ``escanor-cli`` open ``escanor-server`` then ``escanor-cli``.
 
+## Run from Source
 
-
+```git
+git clone https://github.com/mambisi/escanor.git
+```
+```git
+cd escanor
+```
+```git
+cargo run --bin escanor-server
+```
+```git
+cargo run --bin escanor-cli
+```
 
