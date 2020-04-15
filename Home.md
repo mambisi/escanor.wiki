@@ -38,14 +38,16 @@ $ systemctl start escanor-server
 ```sh
 $ systemctl enable escanor-server
 ```
-```sh
-$ systemctl enable escanor-server
-```
+
 Run the Cli
 ```sh
 $ escanor-cli
 ```
-## Runu
+### Installing on Windows
+Download the ``escanor_0.1.0_win64.zip`` there are two files ``escanor-server.exe`` and ``escanor-cli.exe`` open ``escanor-server.exe`` then ``escanor-cli.exe``.
+
+### Installing on Mac
+Download the ``escanor_0.1.0_osx.zip`` there are two files ``escanor-server`` and ``escanor-cli`` open ``escanor-server`` then ``escanor-cli``.
 
 
 
