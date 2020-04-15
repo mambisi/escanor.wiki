@@ -18,6 +18,37 @@ Escanor is a high performance in memory database written in [rust](http://rust-l
 
 - Client Cli included.
 
+## Benchmarks
+```
+Escanor
+------------------------------------------------
+====== SET ======
+  100000 requests completed in 1.35 seconds
+  900 parallel clients
+  1000 bytes payload
+  keep alive: 1
+====== GET ======
+  100000 requests completed in 1.36 seconds
+  900 parallel clients
+  1000 bytes payload
+  keep alive: 1
+
+
+ Redis
+ ---------------------------------------------------
+  ====== SET ======
+  100000 requests completed in 1.32 seconds
+  900 parallel clients
+  1000 bytes payload
+  keep alive: 1
+
+====== GET ======
+  100000 requests completed in 1.37 seconds
+  900 parallel clients
+  1000 bytes payload
+  keep alive: 1
+```
+
 ## Installation
 - You can [Download](https://github.com/mambisi/escanor/releases) the prebuilt binary for (Windows,Linux and Mac) on the release page.
 - Build from the source.
